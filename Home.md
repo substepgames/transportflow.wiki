@@ -1,8 +1,8 @@
-# About
+# Home
 **Transportflow** is a video game developed by **Dynomint studio**. Development started in 2019 and is still ongoing. First public release is planned for early 2020.
 
 # Table of Contents
-* [About](#about)
+* [Home](#home)
 * [Gameplay](Gameplay#gameplay)
 * [Model](Model#model)
     - [Common](Model#common)
