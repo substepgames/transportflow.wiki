@@ -3,7 +3,7 @@
 
 # Table of Contents
 * [About](#about)
-* [Gameplay](Gameplay.md#gameplay)
+* [Gameplay](Gameplay#gameplay)
 * [Model](Model.md#model)
     - [Common](Model.md#common)
     - [World](Model.md#world)
