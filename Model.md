@@ -47,7 +47,7 @@ Plant growing in [Snowy biome](#biome).
 ## City
 [Human](#population) settlement. Cities are generated randomly using [World generator](#world-generator).
 
-City wealth is described with its [population](#population). Each city has its own [facilities](Transport system.md#facility).
+City wealth is described with its [population](#population). Each city has its own [facilities](Transport-system#facility).
 
 ### Population
-Population is amount of people live in it. The one of [game units](Units.md#units).
+Population is amount of people live in it. The one of [game units](Units#units).
