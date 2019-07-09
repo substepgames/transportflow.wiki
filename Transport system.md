@@ -51,7 +51,7 @@ Transport type       |Vehicle type
 ### Cargo tree
 
 ## Facility
-Each city has it's own facilities. There are 3 types.
+Facility is a waypoint of transportation route. All you do is transporting [cargos](#cargo) from one facility to another to make money. Each city has it's own facilities. There are 3 types.
 
 Type            |Functionality
 ----------------|-------------
@@ -60,3 +60,19 @@ Manufacturer    |Create cargo, require other cargo as raw material. Manufacturin
 Consumer        |Not create cargo, require other cargo to consume
 
 ### Facility list
+
+### Facility level
+Each facility has its own level that describes how big it is. The higher level it has - more cargos it's produce/consume. If facility is placed in [city](Model#city), then its level fully depends on [city population](Model#population). Dependency of facility level on population is shown in table.
+
+Facility level           |City population
+-------------------------|---------------
+1                        |[0, 100]
+2                        |[101, 200]
+3                        |[201, 500]
+4                        |[501, 1k]
+5                        |[1k, 2k]
+6                        |[2k, 5k]
+7                        |[5k, 10k]
+8                        |[10k, 20k]
+9                        |[20k, 50k]
+10                       |[50k, ∞]

@@ -6,6 +6,9 @@ This section describes entities that used in the game. It will give you better u
 ### Game state
 Game state is a set of variables describing everything that happens. Every render frame, every sound, everything is based on game state. It is changed through services, which invoked through GUI itself.
 
+### Tick
+Tick is lowest time duration in game. [Game state](#game-state) is updated each tick. `1 tick = 1 second / 60` so each realtime second equals to 60 ticks.
+
 ### Tile map
 Tile map is a set of [tiles](#tile) including its communication. Tile map is generated using [World generator](#world-generator) once the game is created and used in [Game state](#game-state).
 
@@ -50,4 +53,4 @@ Plant growing in [Snowy biome](#biome).
 City wealth is described with its [population](#population). Each city has its own [facilities](Transport-system#facility).
 
 ### Population
-Population is amount of people live in it. The one of [game units](Units#units).
+Population is amount of people live in city. The one of [game units](Units#units). How population affects city's facilities [here](Transport-system#facility-level).
