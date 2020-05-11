@@ -4,16 +4,16 @@ This section describes entities that used in the game. It will give you better u
 ## Common
 
 ### Game state
-Game state is a set of variables describing everything that happens. Every render frame, every sound, everything is based on game state. It is changed through services, which invoked through GUI itself.
+Game state is a set of variables describing everything that happens. Every render frame, every sound, everything based on game state. It is changed through services, which invoked through GUI itself.
 
 ### Tick
-Tick is lowest time duration in game. [Game state](#game-state) is updated each tick. `1 tick = 1 second / 60` so each realtime second equals to 60 ticks.
+Tick is the lowest time duration in game. [Game state](#game-state) is updated each tick. `1 tick = 1 second / 60` so each realtime second equals to 60 ticks.
 
 ### Tile map
-Tile map is a set of [tiles](#tile) including its communication. Tile map is generated using [World generator](#world-generator) once the game is created and used in [Game state](#game-state).
+Tile map is a set of [tiles](#tile) including its communication. Tile map generated using [World generator](#world-generator) once the game created and used in [Game state](#game-state).
 
 ### Tile
-Tile is a smallest game entity. Describes a piece of land. Stores info about [land](#land), [roads](#road) and [buildings](#building).
+Tile is the smallest game entity. Describes a piece of land. Stores info about [land](#land), [roads](#road) and [buildings](#building).
 
 Has 3 layers: ground, underground and overground. It needs to be able to store [bridges](#bridge) and [tunnels](#tunnel).
 

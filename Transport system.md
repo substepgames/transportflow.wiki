@@ -62,7 +62,7 @@ Consumer        |Not create cargo, require other cargo to consume
 ### Facility list
 
 ### Facility level
-Each facility has its own level that describes how big it is. The higher level it has - more cargos it's produce/consume. If facility is placed in [city](Model#city), then its level fully depends on [city population](Model#population). Dependency of facility level on population is shown in table.
+Each facility has its own level describing how big it is. The higher level it has - more cargos it's produce/consume. If facility placed in [city](Model#city), then its level fully depends on [city population](Model#population). Dependency of facility level on population shown in the table below.
 
 Facility level           |City population
 -------------------------|---------------
