@@ -51,7 +51,7 @@ Transport type       |Vehicle type
 ### Cargo tree
 
 ## Facility
-Facility is a waypoint of transportation route. All you do is transporting [cargos](#cargo) from one facility to another to make money. Each city has it's own facilities. There are 3 types.
+Facility is a waypoint of transportation route. All you do is transporting [cargos](#cargo) from one facility to another to make money. Each city has its own facilities. There are 3 types.
 
 Type            |Functionality
 ----------------|-------------
